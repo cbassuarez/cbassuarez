@@ -1,35 +1,82 @@
-## Seb Suarez-Solis
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/cbassuarez/cbassuarez/main/type/line1-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/cbassuarez/cbassuarez/main/type/line1-still.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cbassuarez/cbassuarez/main/type/line1-night.webp"><img src="https://raw.githubusercontent.com/cbassuarez/cbassuarez/main/type/line1.webp" width="89%" align="middle" alt="Sebastian Suarez-Solis. Which finger do you lift?"></picture></summary>
 
-I’m a **product engineer and composer**. Whether I’m playing percussion or working with a coding agent, I want a clear cue for when to come in.
+<p align="center"><a name="finger"></a><br><br><sub>A   B   <i>A</i></sub></p>
 
-[Portfolio](https://cbassuarez.com/portfolio) · [Email me](mailto:contact@cbassuarez.com) · [Play Word Drift (30s)](https://cbassuarez.com/labs/word-drift/)
+*Which finger do you lift?*
 
-### [nus](https://github.com/cbassuarez/nus) · A workspace for coding agents
+I play A, then B, then A again. My hands are where B left them. I still remember how I played A.
 
-I built a terminal, browser and editor in Rust. When you tuck the terminal away, a [row of lights](https://cbassuarez.com/portfolio/nus) tells you what each session is doing, even in a monochrome theme.
+I wanted to know if [ContinuoNet](https://github.com/cbassuarez/continuonet/blob/318791b391dee5082589669aadf6634c6c126fd6/pretrain/round167/README.md) could do both. I kept the hand at the end of B fixed and withheld the record of which upper notes it had played in A and when. In [32 of 60 trials](#user-content-type) the second A changed.
 
-**■** Running　 **◆** Needs input　 **●** Finished
+To isolate the effect of a single note, I required the hands to agree right up to the instant the new note sounded. [Nothing passed.](https://github.com/cbassuarez/continuonet/blob/318791b391dee5082589669aadf6634c6c126fd6/pretrain/round167/MEMORY.md) I looked a little earlier. In [two takes](https://github.com/cbassuarez/continuonet/blob/318791b391dee5082589669aadf6634c6c126fd6/pretrain/round167/sound.json), the first difference was which finger lifted, a tenth of a second before the strike.
 
-If Claude Code asks to run `cargo test`, you can [answer from the sidebar](https://github.com/cbassuarez/nus/blob/3566ee53c6ea4059da47ebfa05848db785a90bbe/spikes/composite/src/agent.rs#L404-L446) without hunting through tabs.
+[What else can you play with one key?](#user-content-lamp)
 
-### [dmosh](https://dmosh.com/about/#example) · A video editor for breaking footage on purpose
+</details>
 
-You can glitch just one moving subject in the browser. When I hid a flower in a test clip, SAM 2.1 latched onto the wrong petals. I added a check that [caught all 14 false selections](https://github.com/cbassuarez/dmosh/blob/9abff0da581ad9c85f981670a03fde43fc4960d6/docs/subject-tracking-evaluation.md#actual-clip-and-controlled-failures) in that test. The editor leaves those frames clean and flags them for review.
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/cbassuarez/cbassuarez/main/type/line2-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/cbassuarez/cbassuarez/main/type/line2-still.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cbassuarez/cbassuarez/main/type/line2-night.webp"><img src="https://raw.githubusercontent.com/cbassuarez/cbassuarez/main/type/line2.webp" width="89%" align="middle" alt="Sebastian Suarez-Solis. What does a light let you do?"></picture></summary>
 
-### [Retwin](https://retwin.app/?example=room#start) · From a 3D scan to tape on the floor
+<p align="center"><a name="lamp"></a><br><br><sub>■   ◆   ●</sub></p>
 
-I built Retwin so installers can lay out a 3D model at full scale with tape. To find a circular panel in a partial scan, I trained an 80-parameter network. It picked the right surface in [428 of 500 simulated scenes](https://github.com/cbassuarez/retwin/blob/29ba66e17b02eeeed136984e3ae24d611f87b0bf/docs/model-card.md#reproduced-results) with heavy data loss, up from 233 with geometry alone.
+*What does a light let you do?*
 
-### [ContinuoNet](https://github.com/cbassuarez/continuonet) · A model that improvises at the keyboard
+I sketched [three ways](https://cbassuarez.com/portfolio/nus) to see what a coding agent is doing when its terminal is tucked away. In [nus](https://github.com/cbassuarez/nus), a pulsing **■** means the agent is working. A solid **◆** means it needs you. **●** means it’s finished.
 
-I trained a recurrent network on recorded harpsichord performances. Two chords can each fit under one hand and still be impossible to connect. My [fingering solver](https://github.com/cbassuarez/continuonet/blob/318791b391dee5082589669aadf6634c6c126fd6/player/FINGERING.md) tracks which keys are still down and whether a free finger can reach the next note.
+Say Claude Code asks to run `cargo test`. You can answer from the sidebar. Your [answer is a keystroke](https://github.com/cbassuarez/nus/blob/3566ee53c6ea4059da47ebfa05848db785a90bbe/spikes/composite/src/agent.rs#L404-L446) sent to the waiting terminal.
 
-[<picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/cbassuarez/continuonet/318791b391dee5082589669aadf6634c6c126fd6/docs/passacaglia-still.png"><img width="100%" alt="Hear ContinuoNet improvise the upper voices over Bach’s repeating bass line." src="https://raw.githubusercontent.com/cbassuarez/continuonet/318791b391dee5082589669aadf6634c6c126fd6/docs/passacaglia.gif"></picture>][take]
+In [*CONSTRUCTIONS*](https://cbassuarez.com/chu), four performers played six light sculptures from their phones. They read a score of *on* and *off*. The light that told them the switch had worked was also the piece.
 
-[Play the four variations][take] · Bach wrote the bass line. ContinuoNet improvised the upper voices.
+[What happens when everyone leaves?](#user-content-room)
 
----
+</details>
 
-My portfolio also runs in a terminal. Try `ssh portfolio@ssh.cbassuarez.com` and press `q` to leave.
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/cbassuarez/cbassuarez/main/type/line3-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/cbassuarez/cbassuarez/main/type/line3-still.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cbassuarez/cbassuarez/main/type/line3-night.webp"><img src="https://raw.githubusercontent.com/cbassuarez/cbassuarez/main/type/line3.webp" width="89%" align="middle" alt="Sebastian Suarez-Solis. How do you tell an empty room from a broken sensor?"></picture></summary>
 
-[take]: https://cbassuarez.com/labs/continuonet/#k=Cm&m=3%2F4&n=4&s=374461&b=C2*2+C3*1+%7C+G3%3An*2+Eb3*1+%7C+F3*2+G3%3An*1+%7C+Ab3*2+F3*1+%7C+G3%3An*2+D3%3A6*1+%7C+Eb3*2+B2%3A6*1+%7C+C3*2+F2*1+%7C+G2%3A4-n*3&f=C2*3&i=organ&q=65&g=passacaille&r=french&e=0.75&c=key&p=AQQ9AOQCxwH5AsQB-gLEAfgCyQH0AsUB6ALHAeoCxAGlBJYDuQH5AsUB7QLHAeICwwHpAsgB6AK5AeMCyAGoBJoDwAHhAsAB5gLIAfgCyQHuAsMB8gLJAYEDugGJBJMDwQH0AsIB8QK7AeECuQHwArMB4gK0Ad0CuwHaBJSSASQA1AI8AKIEPwBLQwCwAT9ZyQNIWYABMLIBxgFDDPgFN7sB5QI7AOgCPgDrAjP5AsIBOgizAT8OrgE1rgHjAkEAYDgH4QI8BN8CRFdXQVtbRF4qQS8wNzC4AT4AuwFHAMQBQ6QBFzgg4QJIAIgBPAXaAj8E9AFEswG5AUFCHT8eWDVcvQE8BroBRALBAUEBwAE3wAHeAkMAtQE7B0g-CNACO06CAkddT0NUZjJmuQE6AJ0EPhGrAUEGpQEzrgHSAj8AJzcF-wFBJCRDMVY_WrQBN1pJL1rFATcFnAQ7AL8BPgC5ATDCAegCPACyATMESTNW-wE_W1Y8Xq4EKVe6ATUCEDgAUjcSEjUTWzg7WTMnEjIUEjATEysUogQyAPUBNwLzATuRAoYCOAIbMgf4ATcWDjgQDTcQEDUTEDcTqAEkrQH-AjMA4QE_D7cEPBPgAjXLASI3KSM4JBg3GRw1IiAwIa4BNwCuATwAsAE3uQHjAj4GqQFDAckBOwVEO1KGAj5fowFEHxdDGBpBHBc_Ih5BIyEzJMQBQwC8AToDuQE1wgHqAkEAhAE4AqYBPAjOAkR_KDgtnAFBAFlEXFQ3W8YBSgCUAT4DsQFDA64BR48BMjgyzQJIAFg8BJgEPwbJAURSUkhVUz4oGz8hIEQPVEEUIkMmHDUfvQFBAB9ECK8BQxgQQRwNQxcVQRotPzEiNyXUAj4A2QJDAFo7AdcCR1tWQ1lLR1FgMmPCAToP3wJDABtGALABQR4NQxAMQQ8QPxIRPhNSM1fSAkMAJj8H3QFEJh9GLVM6WrQBQwDlAkE8Ej8WFz4bHDwjIC8krgE7ALEBPgCxATC5AdsCPwAoPAa5BjceqwJBCCRDLSc_KilDLys_MCc-KCU_Ki8pL8cBNQC6ATgAvwEryAGGBDcD6gMyBJQEO40ChwI12gEhNyIRJBiBAzMC0AQ8AfQDPwHMBDCWA78BOmAWOBkWOhkUPBcUNxfeAj4A0QJDA-0DOw-_AjPPArsBOgFHPE8UPhcUPBUhRhQtOhAdNSDQAjgP8AE8Dy5BD7cCPC38ATiyAVA3WrwBRwDIAT4BuAFDAhNEFhNDGWhBfRY4GfUCPwAVSAATPBXMAjXjAsEBQQMQRACyAUgBrwFDEAxBFE8_ZBE-FRE8FA83FOICPgCyAkcArwFKtwFKR1tbPz4aMh7CAT4ALEEDKUgAFUYdDEgPDUYPEEQTEEYSWzNg6wI6DdQCPwDXAkMGqAQv3wK9ATsFUj4FtgE7WlwwZeoCNwD9AjwKtQY_DdgCKeoCsgE1BKEBOAF1OnYaOBsjKySFBDcA_QMyA_oDO4EC-QEkhQKOAz8B0wQzBfMCPAjCATrOAQ44EQ43EA04EQ46FBI8Fm8wW8ABMwKoAToaDDwUDzoSEzgaGjobHTwiIzco8gI-APQCOwjcAkME_QIz6AK2AToDqgE_D5kBRA8LQxcaRB8iRic_NUTuAkgAXkQHoAJBAYkCTVpQSFZVSlwlQwQVQRdASBwmNyavAUcAuwE-AaYBQwJsQW0aQxsrODDeAkgAUz8DyAI8AsMCRFFXSFqxATWxAa4BRAOtATe2Ae4COwDcAkMOvQE-FPkDRLUBIEMlG0EgDUMWEkQdHTIhqAFGAKsBQwMRQRMOQxANQRB4M33MAj8H2wI3AecGQwDzAUOBAogCL1mpAT4DGDsdFzwbGj4dGD8gET4XIDAlyQI8AMUGPwCoAUOvAVE_WVUpVbkBNRWIATgAiAErpgG2BDICywQ3AM8CO6sCoAI1JSE3JSE4JRU3Hho1Ih03HiA4JRw3JBEkF8oFMATHBTcCxwU8AsYFPwTEBQ
+<p align="center"><a name="room"></a><br><br><sub>12 s   0.12 s   8 s</sub></p>
+
+*How do you tell an empty room from a broken sensor?*
+
+In [*THE TUB*](https://github.com/cbassuarez/the-tub-harness), a sound installation I co-created, the room calls out when nobody’s playing. The [Swift controller](https://github.com/cbassuarez/the-tub-harness/blob/3d027a661079fd1226662cb4f0cd00d7d45056f0/TheTubHarness/TheTubHarness/SirenSongCoordinator.swift#L103-L162) waits for all three pedestals to report idle for twelve seconds. If one goes silent for more than 1.2 seconds, [the count starts over](https://github.com/cbassuarez/the-tub-harness/blob/3d027a661079fd1226662cb4f0cd00d7d45056f0/TheTubHarness/TheTubHarnessTests/SirenSongCoordinatorTests.swift#L176-L219).
+
+Press a button. The call dies away in [120 milliseconds](https://github.com/cbassuarez/the-tub-harness/blob/3d027a661079fd1226662cb4f0cd00d7d45056f0/TheTubHarness/TheTubHarness/SirenSongCoordinator.swift#L12-L23). The live sound takes eight seconds to swell back in.
+
+[What happens when you lift your finger?](#user-content-finger)
+
+</details>
+
+<sub><i>Each letter is <a href="#user-content-type">one trial</a>. Open a name. Leave it open.</i></sub>
+
+I’m a software engineer and composer. I study [second-order cybernetics](https://cbassuarez.com/papers/concerning-human-understanding.pdf) through the instruments I build.
+
+I built [nus](#user-content-lamp), a terminal, browser and editor in Rust, and trained [ContinuoNet](https://huggingface.co/cbassuarez/ContinuoNet) to improvise at the keyboard.
+
+[<picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/cbassuarez/continuonet/318791b391dee5082589669aadf6634c6c126fd6/docs/passacaglia-still.png"><img width="100%" alt="Watch ContinuoNet play four organ variations with sound. One minute, 37 seconds." src="https://raw.githubusercontent.com/cbassuarez/continuonet/318791b391dee5082589669aadf6634c6c126fd6/docs/passacaglia.gif"></picture>][film]
+
+[Four variations on a bass by Bach][film]  <sub>organ, 1′37″</sub>  
+At 0:45 the chord holds. At 1:08 the bass begins again. Listen to the voice that dips and climbs back.
+
+<sub>Try the [player](https://cbassuarez.com/labs/continuonet/), inspect the [fingering solver](https://github.com/cbassuarez/continuonet/blob/318791b391dee5082589669aadf6634c6c126fd6/player/FINGERING.md) or get the [weights on Hugging Face](https://huggingface.co/cbassuarez).</sub>
+
+<details>
+<summary><i>How the names were set</i></summary>
+
+<p align="center"><a name="type"></a><br><br><sub>4 × 5 × 3</sub></p>
+
+My name has twenty letters. I set it three times. Each letter stands for one [comparison](https://github.com/cbassuarez/continuonet/blob/318791b391dee5082589669aadf6634c6c126fd6/pretrain/round167/verify167.py#L34-L57). I played A–B–A with and without a record of the first A’s keystrokes.
+
+In the first line, B lasts eight events. In the second, sixteen fit into the same span. In the third, those sixteen take twice as long. Read four letters at a time, skipping the space and hyphen. Each group represents [one passage at four settings](https://github.com/cbassuarez/continuonet/blob/318791b391dee5082589669aadf6634c6c126fd6/pretrain/round167/returns167.py#L25-L42).
+
+In 29 trials the sequence of pitches changed. Those letters lift off the page in blue, red or green. Three changed only in timing. Those turn in place, in gold. The 28 upright letters stand for identical performances. A dot marks a trial where the player never consulted the earlier keys.
+
+You can read [the same three lines in Python](https://github.com/cbassuarez/cbassuarez/blob/main/type/score.py).
+
+[Which finger moved first?](#user-content-finger)
+
+</details>
+
+You can [browse my portfolio](https://cbassuarez.com/portfolio), open it with `ssh portfolio@ssh.cbassuarez.com`, or [write to me](mailto:contact@cbassuarez.com).
+
+[film]: https://huggingface.co/cbassuarez/ContinuoNet/resolve/v1.0.0/passacaglia-r183.mp4
