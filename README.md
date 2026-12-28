@@ -1,95 +1,35 @@
-# Hi, I'm Seb Suarez-Solis / `cbassuarez`
+## Seb Suarez-Solis
 
-I build gallery pieces, AI-assisted workflows, real-time media systems, and artist tooling.
+I’m a **product engineer and composer**. Whether I’m playing percussion or working with a coding agent, I want a clear cue for when to come in.
 
-Current focus on human-AI workflow protocols & agentic tooling, [net artworks](#labs), media infrastructure, etc.; you get the point. 
+[Portfolio](https://cbassuarez.com/portfolio) · [Email me](mailto:contact@cbassuarez.com) · [Play Word Drift (30s)](https://cbassuarez.com/labs/word-drift/)
 
-<img width="2000" height="1125" alt="co_nyc_sync" src="https://github.com/user-attachments/assets/6e3bc7ab-9467-4a75-9840-c792080db2d0" />
+### [nus](https://github.com/cbassuarez/nus) · A workspace for coding agents
 
-*`co`, a site-specific generative artwork that lives [here](https://github.com/cbassuarez/co)*
+I built a terminal, browser and editor in Rust. When you tuck the terminal away, a [row of lights](https://cbassuarez.com/portfolio/nus) tells you what each session is doing, even in a monochrome theme.
 
-## Selected repos
+**■** Running　 **◆** Needs input　 **●** Finished
 
-| Project | What it is | Signal |
-| --- | --- | --- |
-| [Viable Prompt Protocol](https://github.com/cbassuarez/viable-prompt-protocol) | Versioned protocol for human-AI collaboration, review loops, assumptions, and repeatable QA | AI workflow design · documentation · evaluation |
-| [Tell me about your day](https://cbassuarez.com/labs/tell-me-about-your-day) |  Gallery work; receipt printer confessional and reel uptake mechanism // AI-assisted intake, moderation, routing, and publication pipeline | Cloudflare Workers · guardrails · Python bridge · public input |
-| [dmosh](https://github.com/cbassuarez/dmosh) | Cross-platform video datamosher | Rust/WASM · ffmpeg · Tauri |
-| [Praetorius](https://github.com/cbassuarez/praetorius) | CLI/runtime for synchronized media review and CMS-ready presentation | TypeScript · validation · templates · handoff |
-| [letgo](https://github.com/cbassuarez/letgo) | Distributed media-performance system for projection + audience phones | Swift · WebSockets · React · HLS · Redis/Postgres |
-| [phase-space](https://github.com/cbassuarez/phase-space) | Cross-platform audiovisual system / visual instrument | Rust/WASM · Three.js · Web Audio · ~12.7k LOC |
-| [Dex Digital Sample Library](https://dexdsl.org) | Open media infrastructure and artist archive | 5TB · 25 artists · public access · metadata/workflows |
+If Claude Code asks to run `cargo test`, you can [answer from the sidebar](https://github.com/cbassuarez/nus/blob/3566ee53c6ea4059da47ebfa05848db785a90bbe/spikes/composite/src/agent.rs#L404-L446) without hunting through tabs.
 
-## Current work
+### [dmosh](https://dmosh.com/about/#example) · A video editor for breaking footage on purpose
 
-* **AI workflow systems**
-* **Tooling for artists**
-* **Real-time media infrastructure**
-* **System-based/cybernetic artworks**
+You can glitch just one moving subject in the browser. When I hid a flower in a test clip, SAM 2.1 latched onto the wrong petals. I added a check that [caught all 14 false selections](https://github.com/cbassuarez/dmosh/blob/9abff0da581ad9c85f981670a03fde43fc4960d6/docs/subject-tracking-evaluation.md#actual-clip-and-controlled-failures) in that test. The editor leaves those frames clean and flags them for review.
 
-## Technical range
+### [Retwin](https://retwin.app/?example=room#start) · From a 3D scan to tape on the floor
 
-`TypeScript` · `Python` · `Swift` · `Rust/WASM` · `React` · `Cloudflare Workers` · `WebSockets` · `WebGL / Three.js` · `Web Audio` · `HLS` · `PostgreSQL` · `Redis` · `GitHub Actions` · `LLM workflows` · `prompt/context engineering` · `human-in-the-loop review` · `documentation-first tooling`
+I built Retwin so installers can lay out a 3D model at full scale with tape. To find a circular panel in a partial scan, I trained an 80-parameter network. It picked the right surface in [428 of 500 simulated scenes](https://github.com/cbassuarez/retwin/blob/29ba66e17b02eeeed136984e3ae24d611f87b0bf/docs/model-card.md#reproduced-results) with heavy data loss, up from 233 with geometry alone.
 
-## How I work
+### [ContinuoNet](https://github.com/cbassuarez/continuonet) · A model that improvises at the keyboard
 
-1. Clear separation between concept and build. 
-2. Build the smallest useful system first. 
-3. Treat AI workflows as systems with context, outputs, review, tests, handoff, and human judgment.
-4. Prefer public demos, reproducible examples; make the real thing first.
-5. Make the infrastructure visible.
+I trained a recurrent network on recorded harpsichord performances. Two chords can each fit under one hand and still be impossible to connect. My [fingering solver](https://github.com/cbassuarez/continuonet/blob/318791b391dee5082589669aadf6634c6c126fd6/player/FINGERING.md) tracks which keys are still down and whether a free finger can reach the next note.
 
-## labs (net artworks at cbassuarez.com)
+[<picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/cbassuarez/continuonet/318791b391dee5082589669aadf6634c6c126fd6/docs/passacaglia-still.png"><img width="100%" alt="Hear ContinuoNet improvise the upper voices over Bach’s repeating bass line." src="https://raw.githubusercontent.com/cbassuarez/continuonet/318791b391dee5082589669aadf6634c6c126fd6/docs/passacaglia.gif"></picture>][take]
 
-Labs routes are artworks that live on my personal site.
+[Play the four variations][take] · Bach wrote the bass line. ContinuoNet improvised the upper voices.
 
-These are browser-native works, public sketches, feeds, instruments, ledgers, and small systems that run on the site itself. Some are finished pieces. Some are unstable rooms. Some are utilities or residues from larger works. All of them treat the website as a site of behavior rather than a container for documentation.
+---
 
->### [(to)complete](https://cbassuarez.com/labs/corpus/)
->**one shared sentence, mutated by visitation**
->A networked text work that grows one visit at a time. The page borrows the promise of autocomplete, then refuses closure: every accepted visit adds language to a sentence that keeps becoming more complete and less finished.
+My portfolio also runs in a terminal. Try `ssh portfolio@ssh.cbassuarez.com` and press `q` to leave.
 
->### [String](https://cbassuarez.com/labs/string)
->**shared live string instrument**
->A browser instrument for distant sympathetic action. Each visitor plays one string; each pluck travels outward, disturbs nearby strings, and returns as resonance.
-
->### [seb's REPL](https://cbassuarez.com/labs/repl)
->**live-coding score-grid REPL**
->A score-grid environment for live coding, testing, and operating musical or performative structures from inside the browser.
-
->### [seb feed](https://cbassuarez.com/labs/feed)
->**live operator activity timeline**
->A public feed of site activity, maintenance, operation, and traces: the website showing some of its own ongoing life.
-
->### [chunk surfer](https://cbassuarez.com/labs/chunk-surfer)
->**navigable chunk-field lab surface**
->A walkable field of fragments. The page behaves less like an audio player than a terrain: something entered, crossed, skimmed, and sounded from inside.
-
->### [tell me about your day](https://cbassuarez.com/labs/tell-me-about-your-day)
->**daily submission and reels route**
->A small daily intake system for ordinary report, confession, anecdote, and mood; a social form powered by Amazon Bedrock.
-
->### [this person](https://cbassuarez.com/labs/this-person)
->**advertising-profile extraction and return loop**
->A consented extraction work about ad profiles, addressability, inference, and return. A wall of real left behind ads and identifiers.
-
->### [microwear](https://cbassuarez.com/labs/morts)
->**computational-wear accounting unit**
->A tiny benchmark-ledger for computational wear. It reports battery-mort and thermal-mort after a short multi-core run, turning invisible device fatigue into a countable unit.
-
->### [anteroom](https://cbassuarez.com/labs/room)
->**usually closed**
->A closed or intermittently available room: open only when two or more users find a 404 route.
-
-## Links
-
-* Portfolio: [cbassuarez.com](https://cbassuarez.com)
-* LinkedIn: [Sebastian Suarez-Solis](https://www.linkedin.com/in/sebastian-suarez-solis-4a7668257/)
-* Viable Prompt Protocol: [viableprompt.org](https://viableprompt.org)
-* Stage Devices: [stagedevices.com](https://stagedevices.com)
-* Dex Digital Sample Library: [dexdsl.org](https://dexdsl.org)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-cbassuarez.com-black)](https://cbassuarez.com)
-[![VPP](https://img.shields.io/badge/VPP-viableprompt.org-black)](https://viableprompt.org)
-[![GitHub](https://img.shields.io/badge/GitHub-cbassuarez-black?logo=github)](https://github.com/cbassuarez)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sebastian%20Suarez--Solis-blue?logo=linkedin)](https://www.linkedin.com/in/sebastian-suarez-solis-4a7668257/)
+[take]: https://cbassuarez.com/labs/continuonet/#k=Cm&m=3%2F4&n=4&s=374461&b=C2*2+C3*1+%7C+G3%3An*2+Eb3*1+%7C+F3*2+G3%3An*1+%7C+Ab3*2+F3*1+%7C+G3%3An*2+D3%3A6*1+%7C+Eb3*2+B2%3A6*1+%7C+C3*2+F2*1+%7C+G2%3A4-n*3&f=C2*3&i=organ&q=65&g=passacaille&r=french&e=0.75&c=key&p=AQQ9AOQCxwH5AsQB-gLEAfgCyQH0AsUB6ALHAeoCxAGlBJYDuQH5AsUB7QLHAeICwwHpAsgB6AK5AeMCyAGoBJoDwAHhAsAB5gLIAfgCyQHuAsMB8gLJAYEDugGJBJMDwQH0AsIB8QK7AeECuQHwArMB4gK0Ad0CuwHaBJSSASQA1AI8AKIEPwBLQwCwAT9ZyQNIWYABMLIBxgFDDPgFN7sB5QI7AOgCPgDrAjP5AsIBOgizAT8OrgE1rgHjAkEAYDgH4QI8BN8CRFdXQVtbRF4qQS8wNzC4AT4AuwFHAMQBQ6QBFzgg4QJIAIgBPAXaAj8E9AFEswG5AUFCHT8eWDVcvQE8BroBRALBAUEBwAE3wAHeAkMAtQE7B0g-CNACO06CAkddT0NUZjJmuQE6AJ0EPhGrAUEGpQEzrgHSAj8AJzcF-wFBJCRDMVY_WrQBN1pJL1rFATcFnAQ7AL8BPgC5ATDCAegCPACyATMESTNW-wE_W1Y8Xq4EKVe6ATUCEDgAUjcSEjUTWzg7WTMnEjIUEjATEysUogQyAPUBNwLzATuRAoYCOAIbMgf4ATcWDjgQDTcQEDUTEDcTqAEkrQH-AjMA4QE_D7cEPBPgAjXLASI3KSM4JBg3GRw1IiAwIa4BNwCuATwAsAE3uQHjAj4GqQFDAckBOwVEO1KGAj5fowFEHxdDGBpBHBc_Ih5BIyEzJMQBQwC8AToDuQE1wgHqAkEAhAE4AqYBPAjOAkR_KDgtnAFBAFlEXFQ3W8YBSgCUAT4DsQFDA64BR48BMjgyzQJIAFg8BJgEPwbJAURSUkhVUz4oGz8hIEQPVEEUIkMmHDUfvQFBAB9ECK8BQxgQQRwNQxcVQRotPzEiNyXUAj4A2QJDAFo7AdcCR1tWQ1lLR1FgMmPCAToP3wJDABtGALABQR4NQxAMQQ8QPxIRPhNSM1fSAkMAJj8H3QFEJh9GLVM6WrQBQwDlAkE8Ej8WFz4bHDwjIC8krgE7ALEBPgCxATC5AdsCPwAoPAa5BjceqwJBCCRDLSc_KilDLys_MCc-KCU_Ki8pL8cBNQC6ATgAvwEryAGGBDcD6gMyBJQEO40ChwI12gEhNyIRJBiBAzMC0AQ8AfQDPwHMBDCWA78BOmAWOBkWOhkUPBcUNxfeAj4A0QJDA-0DOw-_AjPPArsBOgFHPE8UPhcUPBUhRhQtOhAdNSDQAjgP8AE8Dy5BD7cCPC38ATiyAVA3WrwBRwDIAT4BuAFDAhNEFhNDGWhBfRY4GfUCPwAVSAATPBXMAjXjAsEBQQMQRACyAUgBrwFDEAxBFE8_ZBE-FRE8FA83FOICPgCyAkcArwFKtwFKR1tbPz4aMh7CAT4ALEEDKUgAFUYdDEgPDUYPEEQTEEYSWzNg6wI6DdQCPwDXAkMGqAQv3wK9ATsFUj4FtgE7WlwwZeoCNwD9AjwKtQY_DdgCKeoCsgE1BKEBOAF1OnYaOBsjKySFBDcA_QMyA_oDO4EC-QEkhQKOAz8B0wQzBfMCPAjCATrOAQ44EQ43EA04EQ46FBI8Fm8wW8ABMwKoAToaDDwUDzoSEzgaGjobHTwiIzco8gI-APQCOwjcAkME_QIz6AK2AToDqgE_D5kBRA8LQxcaRB8iRic_NUTuAkgAXkQHoAJBAYkCTVpQSFZVSlwlQwQVQRdASBwmNyavAUcAuwE-AaYBQwJsQW0aQxsrODDeAkgAUz8DyAI8AsMCRFFXSFqxATWxAa4BRAOtATe2Ae4COwDcAkMOvQE-FPkDRLUBIEMlG0EgDUMWEkQdHTIhqAFGAKsBQwMRQRMOQxANQRB4M33MAj8H2wI3AecGQwDzAUOBAogCL1mpAT4DGDsdFzwbGj4dGD8gET4XIDAlyQI8AMUGPwCoAUOvAVE_WVUpVbkBNRWIATgAiAErpgG2BDICywQ3AM8CO6sCoAI1JSE3JSE4JRU3Hho1Ih03HiA4JRw3JBEkF8oFMATHBTcCxwU8AsYFPwTEBQ
