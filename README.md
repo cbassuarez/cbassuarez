@@ -23,7 +23,7 @@ I also make [dmosh](https://dmosh.com/about/#example) for datamoshing video and 
 
 ### Selected contributions
 
-I sped up the chat list in **[Ollama](https://github.com/ollama/ollama/pull/21169)** by simplifying the SQLite query and checking for duplicates only against open chats. With 10,000 synthetic chats on my Mac, the median wait for the first chat to appear in the sidebar fell from 735 ms to 216 ms.
+**[Ollama #21169](https://github.com/ollama/ollama/pull/21169)** · 735 ms → 216 ms to first visible chat (median, 10,000 synthetic chats).
 
 ---
 
