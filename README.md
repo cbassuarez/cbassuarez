@@ -21,6 +21,12 @@ I trained **[ContinuoNet](https://github.com/cbassuarez/continuonet)** on [recor
 
 I also make [dmosh](https://dmosh.com/about/#example) for datamoshing video and [Retwin](https://retwin.app/?example=room#start) for laying out a 3D model at full scale in masking tape.
 
+### Selected contributions
+
+I sped up the chat list in **[Ollama](https://github.com/ollama/ollama/pull/21169)** by simplifying the SQLite query and checking for duplicates only against open chats. With 10,000 synthetic chats on my Mac, the median wait for the first chat to appear in the sidebar fell from 735 ms to 216 ms.
+
+---
+
 [cbassuarez.com](https://cbassuarez.com/portfolio)   [contact@cbassuarez.com](mailto:contact@cbassuarez.com)  
 `ssh portfolio@ssh.cbassuarez.com`
 
